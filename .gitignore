@@ -1,0 +1,39 @@
+# TITAN SOVEREIGN - SHIELDED IGNORE MATRIX
+
+# 1. Critical Security (NEVER PUSH THESE)
+.env
+*.env
+credentials/*.json
+!credentials/credentials_template.json
+token.json
+
+# 2. Local State & Telemetry
+MEMORY/*.db
+MEMORY/*.db-wal
+MEMORY/*.db-shm
+MEMORY/*.json
+logs/
+*.log
+system_pulse.json
+
+# 3. Environments & Dependencies
+node_modules/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.qoder/
+
+# 4. Build Artifacts & Junk
+dist/
+build/
+.DS_Store
+Thumbs.db
+titan-command-center/dist/
+titan-command-center/node_modules/
+
+# 5. Scratch & Temp
+scratch/
+temp/
+*.tmp

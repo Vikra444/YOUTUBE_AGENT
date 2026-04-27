@@ -1,0 +1,29 @@
+# Titan-Sovereign Core Requirements (Clean V6)
+# Industrial Stability & Performance Focused
+
+# AI Intelligence & Cognitive Gateways
+google-genai==1.68.0
+groq==0.37.1
+
+# YouTube Empire & Stealth Uploader
+google-api-python-client==2.192.0
+google-auth-oauthlib==1.3.0
+google-auth-httplib2==0.3.0
+
+# Video Engineering & Rendering
+moviepy==2.2.1
+faster-whisper==1.2.1
+torch==2.10.0
+torchvision==0.25.0
+pillow==11.3.0
+
+# System & Infrastructure
+python-dotenv==1.2.1
+rich==14.3.3
+psutil==7.2.2
+requests==2.32.5
+sqlite3-base==0.0.1; python_version < "3.0" # Usually built-in
+# RPA & Automation (for KhooniSundayFetcher)
+pyperclip==1.9.0
+pyautogui==0.9.54
+pywinauto==0.6.8

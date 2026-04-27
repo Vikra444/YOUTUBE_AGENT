@@ -1,0 +1,81 @@
+{
+  "version": "10.0-TITAN-MULTI-STUDIO",
+  "comment": "Master Production Registry for Autonomous Media Empire",
+  
+  "path_variables": {
+    "base_dir": "c:/Users/Vikram/Videos/YOUTUBE_AGENT",
+    "video_root": "C:/Users/Vikram/Videos",
+    "assets_root": "{{base_dir}}/assets"
+  },
+
+  "global_defaults": {
+    "brand_name": "Titan Empire",
+    "preferred_encoder": ["h264_nvenc", "h264_qsv", "libx264"],
+    "default_resolution": [1920, 1080],
+    "default_fps": 24,
+    "ai_features": {
+      "auto_caption": true,
+      "face_zoom": false,
+      "bgm_ducking": true,
+      "thumbnail_boost": true
+    },
+    "subtitle_style": {
+      "font": "Arial-Bold",
+      "size": 55,
+      "color": "yellow",
+      "stroke_color": "black",
+      "stroke_width": 2,
+      "animation": "pop_in"
+    }
+  },
+
+  "render_profiles": {
+    "ECO": { "preset": "ultrafast", "bitrate": "4M", "threads": 4 },
+    "PREMIUM": { "preset": "medium", "bitrate": "12M", "threads": 8 },
+    "NIGHTMODE": { "preset": "slow", "bitrate": "18M", "threads": 12 },
+    "SHORTS": { "preset": "veryfast", "resolution": [1080, 1920], "fps": 30 }
+  },
+
+  "channels": {
+    "KHOONI_MONDAY_REACTION": {
+      "enabled": true,
+      "theme": "horror",
+      "brand_name": "Khooni Sunday",
+      "source_channel": "https://youtube.com/@khoonimonday",
+      "export_path": "{{video_root}}/KHOONI_SUNDAY",
+      "assets": {
+        "intro_rotation": ["INTRO_V1.mp4", "INTRO_V2.mp4"],
+        "outro_rotation": ["OUTRO_V1.mp4"],
+        "watermark": "LOGO_V1.png",
+        "bgm_folder": "HORROR_BGM"
+      },
+      "edit_overrides": {
+        "start_cut_sec": 0.25,
+        "end_cut_sec": 0.06,
+        "zoom_factor": 1.25,
+        "horror_filter": true
+      }
+    },
+    "LUXURY_LIFESTYLE_AI": {
+      "enabled": false,
+      "theme": "luxury",
+      "brand_name": "Titan Luxury",
+      "export_path": "{{video_root}}/TITAN_LUXURY",
+      "ai_features": { "face_zoom": true },
+      "subtitle_style": { "color": "gold", "size": 65 }
+    },
+    "TECH_FACTS_DAILY": {
+      "enabled": true,
+      "theme": "educational",
+      "brand_name": "Fact Titan",
+      "export_path": "{{video_root}}/FACT_TITAN",
+      "render_profile": "PREMIUM"
+    }
+  },
+
+  "fallback_logic": {
+    "missing_intro": "STAY_SILENT",
+    "missing_outro": "USE_BRAND_LOGO_STILL",
+    "missing_font": "DejaVu-Sans"
+  }
+}

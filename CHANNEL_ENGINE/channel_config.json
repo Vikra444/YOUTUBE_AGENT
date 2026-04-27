@@ -1,0 +1,212 @@
+{
+  "system_defaults": {
+    "timezone": "Asia/Kolkata",
+    "language": "hi",
+    "render_quality": "1080p",
+    "max_parallel_missions": 2,
+    "daily_backup": true,
+    "history_limit": 5000,
+    "emergency_global_stop": false
+  },
+  "channels": [
+    {
+      "id": "khoonisunday",
+      "name": "KhooniSunday",
+      "enabled": true,
+      "emergency_stop": false,
+      "health_score": 100,
+      "last_audit": null,
+      "type": "horror_animation",
+      "sub_niche": "Supernatural Folk Horror",
+      "target_audience": "18-35 Male, Urban/Semi-Urban India",
+      "region_targeting": ["IN", "NP", "BD"],
+      "path": "CONTENT/KHOONI_SUNDAY/",
+      "credentials_path": "credentials/khoonisunday/",
+      "brand_info": {
+        "suffix": "Real Horror Story Hindi | @RealKhooniSunday",
+        "handle": "@RealKhooniSunday",
+        "seo_tags": [
+          "bhoot ki kahani",
+          "hindi horror stories",
+          "horror stories in hindi",
+          "real bhoot",
+          "scary stories hindi",
+          "darawni kahani",
+          "bhoot wala cartoon"
+        ],
+        "welcome_msg": "Welcome to the Khooni Sunday YouTube Channel! Subscribe now for the latest Hindi horror stories.",
+        "disclaimer": "All characters, incidents, names, and situations in this story are entirely fictional. Any resemblance to actual persons, living or dead, is purely coincidental. This video contains horror elements and is intended for a mature audience (15+). This channel and its content are not suitable for children.",
+        "social_links": "👍 Like | 💬 Comment | 🔔 Subscribe to Khooni Sunday channel and Share this video",
+        "categoryId": "1",
+        "language": "hi",
+        "playlist_id": ""
+      },
+      "automation": {
+        "auto_shorts": true,
+        "upload_limit": 2,
+        "burst_mode": {
+          "enabled": false,
+          "multiplier": 3,
+          "trigger_days": ["Sunday", "Halloween"]
+        },
+        "dynamic_limits": {
+          "daily_max": 3,
+          "shorts_per_day": 2,
+          "long_form_per_week": 1
+        }
+      },
+      "analytics": {
+        "target_ctr": 7.5,
+        "target_retention": 45.0,
+        "monitoring_frequency_hrs": 6
+      },
+      "pivot_rules": [
+        {"metric": "ctr", "operator": "<", "threshold": 4.0, "action": "REGEN_THUMBNAIL"},
+        {"metric": "retention", "operator": "<", "threshold": 30.0, "action": "SWITCH_PACING"}
+      ],
+      "scheduling": {
+        "preferred_windows": ["18:00-20:00"],
+        "shorts_windows": ["12:00-14:00"],
+        "stagger_offset_min": 0,
+        "days_priority": ["Fri", "Sat", "Sun"]
+      },
+      "monetization": {
+        "enabled": true,
+        "sponsor_categories": ["Gaming", "Storytelling Apps", "Streaming Services"],
+        "affiliate_links": [
+          {"name": "Horror Merch", "url": "https://shop.khoonisunday.com"}
+        ],
+        "sponsorship_waitlist": true
+      },
+      "ai_strategy": {
+        "personality": "Mysterious Narrator",
+        "risk_level": "low",
+        "focus_keywords": ["urban legend", "indian folklore"],
+        "retention_focus": "hook_heavy"
+      },
+      "platforms": {
+        "youtube": true,
+        "instagram": true,
+        "facebook": false,
+        "tiktok": false
+      },
+      "voice_profile": {
+        "engine": "elevenlabs",
+        "fallback_engine": "google_cloud",
+        "style": "dark cinematic hindi",
+        "gender": "male",
+        "speed": 1.0
+      },
+      "quality": {
+        "resolution": "1080x1920",
+        "fps": 30,
+        "bitrate": "8M"
+      },
+      "growth_mode": {
+        "priority": "aggressive",
+        "shorts_ratio": 0.7,
+        "long_ratio": 0.3
+      }
+    },
+    {
+      "id": "andheriawaaz",
+      "name": "Andheri Awaaz",
+      "enabled": true,
+      "emergency_stop": false,
+      "health_score": 100,
+      "last_audit": null,
+      "type": "horror_animation",
+      "sub_niche": "Urban Legends & Creepypastas",
+      "target_audience": "15-24 Youth, Global Hindi Diaspora",
+      "region_targeting": ["GLOBAL", "US", "UK", "CA", "IN"],
+      "path": "CONTENT/ANDHERI_AWWAZ/",
+      "credentials_path": "credentials/andheriawaaz/",
+      "brand_info": {
+        "suffix": "Real Horror Story | @AndheriAwaaz",
+        "handle": "@AndheriAwaaz",
+        "seo_tags": [
+          "real horror stories",
+          "horror story",
+          "horror stories in hindi",
+          "hindi horror stories",
+          "bhoot ki kahani",
+          "bhutiya kahani",
+          "bhoot wali kahani",
+          "andheri awaaz horror",
+          "bhoot wala train",
+          "bhootiya express"
+        ],
+        "welcome_msg": "Welcome to the Andheri Awaaz YouTube Channel! Subscribe now for the latest chilling Hindi horror stories and paranormal mysteries.",
+        "disclaimer": "All characters, incidents, names, and situations in this story are entirely fictional. Any resemblance to actual persons, is purely coincidental. This video contains horror elements and is intended for a mature audience (15+). This channel and its content are not suitable for children.",
+        "social_links": "👍 Like | 💬 Comment | 🔔 Subscribe to Andheri Awaaz channel and Share this video",
+        "categoryId": "1",
+        "language": "hi",
+        "playlist_id": ""
+      },
+      "automation": {
+        "auto_shorts": true,
+        "upload_limit": 6,
+        "burst_mode": {
+          "enabled": true,
+          "multiplier": 2,
+          "trigger_days": ["Weekend", "Holiday"]
+        },
+        "dynamic_limits": {
+          "daily_max": 10,
+          "shorts_per_day": 8,
+          "long_form_per_week": 2
+        }
+      },
+      "analytics": {
+        "target_ctr": 9.0,
+        "target_retention": 55.0,
+        "monitoring_frequency_hrs": 4
+      },
+      "pivot_rules": [
+        {"metric": "ctr", "operator": "<", "threshold": 5.0, "action": "A/B_TEST_TITLE"},
+        {"metric": "engagement", "operator": "<", "threshold": 2.0, "action": "BOOST_COMMUNITY_POST"}
+      ],
+      "scheduling": {
+        "preferred_windows": ["21:00-23:30"],
+        "shorts_windows": ["15:00-17:00", "20:00-23:00"],
+        "stagger_offset_min": 45,
+        "days_priority": ["Sat", "Sun"]
+      },
+      "monetization": {
+        "enabled": true,
+        "sponsor_categories": ["VPNs", "Tech Gadgets", "Horror Games"],
+        "affiliate_links": [],
+        "sponsorship_waitlist": false
+      },
+      "ai_strategy": {
+        "personality": "Chilling Whisperer",
+        "risk_level": "medium",
+        "focus_keywords": ["creepypasta", "paranormal mystery"],
+        "retention_focus": "visual_shock"
+      },
+      "platforms": {
+        "youtube": true,
+        "instagram": true,
+        "facebook": false,
+        "tiktok": false
+      },
+      "voice_profile": {
+        "engine": "elevenlabs",
+        "fallback_engine": "openai_tts",
+        "style": "dark cinematic hindi",
+        "gender": "male",
+        "speed": 1.0
+      },
+      "quality": {
+        "resolution": "1080x1920",
+        "fps": 30,
+        "bitrate": "8M"
+      },
+      "growth_mode": {
+        "priority": "aggressive",
+        "shorts_ratio": 0.7,
+        "long_ratio": 0.3
+      }
+    }
+  ]
+}

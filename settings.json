@@ -1,0 +1,22 @@
+{
+  "system": {
+    "name": "TITAN SOVEREIGN",
+    "version": "6.0.0",
+    "mode": "SOVEREIGN",
+    "check_interval_minutes": 30,
+    "max_retries": 3,
+    "log_level": "INFO"
+  },
+  "automation": {
+    "headless": true,
+    "auto_shorts": true,
+    "auto_cleanup": true,
+    "engagement_enabled": true,
+    "niche": "HORROR"
+  },
+  "folders": {
+    "processed_dir": "processed",
+    "failed_dir": "failed",
+    "assets_dir": "assets/static"
+  }
+}
